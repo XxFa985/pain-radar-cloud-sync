@@ -1,22 +1,22 @@
-# Pain Radar OS Cloud Sync Summary (2026-12-23)
+# Pain Radar OS Cloud Sync Summary (2026-12-24)
 
 - **Mode**: `incremental`
-- **Started**: 2026-12-23 02:40:26 UTC
-- **Finished**: 2026-12-23 02:41:59 UTC
-- **Bundle Size**: 317.7 KB (plain) / 58.5 KB (gzip)
+- **Started**: 2026-12-24 02:50:03 UTC
+- **Finished**: 2026-12-24 02:50:47 UTC
+- **Bundle Size**: 316.0 KB (plain) / 58.0 KB (gzip)
 
 ## Dimensions Collected
-- **ClinicalTrials.gov**: 56 trials
-- **openFDA Approvals**: 98 approvals
+- **ClinicalTrials.gov**: 51 trials
+- **openFDA Approvals**: 101 approvals
 - **openFDA FAERS Signals**: 159 AE pain-point signals
 - **Target Science (Open Targets + RCSB PDB)**: 14 targets
 - **Molecule Profiles (ChEMBL)**: 24 molecules
 - **Literature (Europe PMC)**: 139 publications
 
 ## Source Health
-- `ctgov`: **ok** (0.6s) — 56 unique trials (nav18_sodium:7/7, kor_biased_mor:3/3, postop_long_acting:26/26, cgrp_migraine:12/12, pain_china:17/17, pain_terminated_watchlist:4/4)
-- `openfda_approvals`: **ok** (6.8s) — 98 FDA approvals
-- `openfda_faers`: **ok** (19.2s) — 159 FAERS signals across 14 pain drugs
-- `opentargets_pdb`: **ok** (6.2s) — 14 targets (Open Targets + RCSB PDB), 0 ChEMBL IDs discovered
-- `chembl`: **ok** (55.0s) — 24 ChEMBL molecules
-- `europepmc`: **ok** (5.5s) — 139 Europe PMC publications
+- `ctgov`: **ok** (1.1s) — 51 unique trials (nav18_sodium:6/6, kor_biased_mor:3/3, postop_long_acting:25/25, cgrp_migraine:10/10, pain_china:16/16, pain_terminated_watchlist:3/3)
+- `openfda_approvals`: **ok** (5.8s) — 101 FDA approvals
+- `openfda_faers`: **ok** (17.1s) — 159 FAERS signals across 14 pain drugs
+- `opentargets_pdb`: **ok** (7.6s) — 14 targets (Open Targets + RCSB PDB), 0 ChEMBL IDs discovered
+- `chembl`: **ok** (4.5s) — 24 ChEMBL molecules
+- `europepmc`: **ok** (8.0s) — 139 Europe PMC publications
