@@ -1,38 +1,38 @@
 {
   "bundle_version": "2.0",
-  "generated_at": "2026-12-30 02:52:18 UTC",
-  "generated_date": "2026-12-30",
+  "generated_at": "2026-12-31 02:52:18 UTC",
+  "generated_date": "2026-12-31",
   "mode": "incremental",
   "meta": {
     "sources": {
       "ctgov": {
         "status": "ok",
-        "elapsed_s": 0.9,
-        "summary": "49 unique trials (nav18_sodium:12/12, kor_biased_mor:3/3, postop_long_acting:19/19, cgrp_migraine:6/6, pain_china:17/17, pain_terminated_watchlist:1/1)"
+        "elapsed_s": 1.2,
+        "summary": "44 unique trials (nav18_sodium:11/11, kor_biased_mor:2/2, postop_long_acting:19/19, cgrp_migraine:4/4, pain_china:16/16, pain_terminated_watchlist:1/1)"
       },
       "openfda_approvals": {
         "status": "ok",
-        "elapsed_s": 5.8,
+        "elapsed_s": 5.3,
         "summary": "96 FDA approvals"
       },
       "openfda_faers": {
         "status": "ok",
-        "elapsed_s": 16.4,
+        "elapsed_s": 15.1,
         "summary": "159 FAERS signals across 14 pain drugs"
       },
       "opentargets_pdb": {
         "status": "ok",
-        "elapsed_s": 7.6,
+        "elapsed_s": 8.1,
         "summary": "14 targets (Open Targets + RCSB PDB), 0 ChEMBL IDs discovered"
       },
       "chembl": {
         "status": "ok",
-        "elapsed_s": 204.5,
+        "elapsed_s": 4.3,
         "summary": "24 ChEMBL molecules"
       },
       "europepmc": {
         "status": "ok",
-        "elapsed_s": 5.2,
+        "elapsed_s": 5.4,
         "summary": "139 Europe PMC publications"
       }
     }
@@ -248,25 +248,6 @@
       "source_tag": "cloud_ctgov_v2"
     },
     {
-      "trial_id": "NCT06696443",
-      "registry": "ctgov",
-      "brief_title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)",
-      "conditions": "Diabetic Peripheral Neuropathic Pain",
-      "interventions": "Suzetrigine (DRUG)",
-      "phase": "PHASE3",
-      "overall_status": "ACTIVE_NOT_RECRUITING",
-      "why_stopped": "",
-      "sponsor": "Vertex Pharmaceuticals Incorporated",
-      "countries": "United States",
-      "enrollment": 455,
-      "primary_outcomes": "Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
-      "start_date": "2024-12-18",
-      "primary_completion_date": "2027-01-25",
-      "has_results": 0,
-      "last_update_date": "2026-12-16",
-      "source_tag": "cloud_ctgov_v2"
-    },
-    {
       "trial_id": "NCT06530563",
       "registry": "ctgov",
       "brief_title": "the Efficacy and Safety of Oliceridine Fumarate Injection for Acute Pain After Abdominal Surgery",
@@ -302,25 +283,6 @@
       "primary_completion_date": "2027-03",
       "has_results": 0,
       "last_update_date": "2026-12-22",
-      "source_tag": "cloud_ctgov_v2"
-    },
-    {
-      "trial_id": "NCT06593392",
-      "registry": "ctgov",
-      "brief_title": "Safety and Tolerability of Difelikefalin in Adolescents on Haemodialysis With Moderate-to-Severe Pruritus",
-      "conditions": "Pruritus; Chronic Kidney Diseases",
-      "interventions": "Difelikefalin (DRUG)",
-      "phase": "PHASE2",
-      "overall_status": "RECRUITING",
-      "why_stopped": "",
-      "sponsor": "Vifor Fresenius Medical Care Renal Pharma",
-      "countries": "China, Greece, Israel, Romania, Saudi Arabia, Spain, United Arab Emirates, United Kingdom",
-      "enrollment": 18,
-      "primary_outcomes": "Incidence of adverse events (AEs)",
-      "start_date": "2026-08-04",
-      "primary_completion_date": "2029-08-15",
-      "has_results": 0,
-      "last_update_date": "2026-12-16",
       "source_tag": "cloud_ctgov_v2"
     },
     {
@@ -742,44 +704,6 @@
       "source_tag": "cloud_ctgov_v2"
     },
     {
-      "trial_id": "NCT05164172",
-      "registry": "ctgov",
-      "brief_title": "A Study With Eptinezumab in Children and Adolescents (6 to 17 Years) With Chronic or Episodic Migraine",
-      "conditions": "Migraine",
-      "interventions": "Eptinezumab (DRUG)",
-      "phase": "PHASE3",
-      "overall_status": "RECRUITING",
-      "why_stopped": "",
-      "sponsor": "H. Lundbeck A/S",
-      "countries": "Argentina, Canada, Italy, Mexico, Poland, Portugal, Serbia, Spain, Turkey (Türkiye), United Kingdom, United States",
-      "enrollment": 600,
-      "primary_outcomes": "Number of Participants With Treatment Emergent Adverse Events",
-      "start_date": "2021-12-01",
-      "primary_completion_date": "2028-04-30",
-      "has_results": 0,
-      "last_update_date": "2026-12-16",
-      "source_tag": "cloud_ctgov_v2"
-    },
-    {
-      "trial_id": "NCT05897320",
-      "registry": "ctgov",
-      "brief_title": "A Study of Eptinezumab in Pediatric Participants With Episodic Migraine",
-      "conditions": "Episodic Migraine",
-      "interventions": "Eptinezumab (DRUG); Placebo (DRUG)",
-      "phase": "PHASE3",
-      "overall_status": "RECRUITING",
-      "why_stopped": "",
-      "sponsor": "H. Lundbeck A/S",
-      "countries": "Argentina, Canada, Italy, Mexico, Poland, Portugal, Serbia, Spain, Turkey (Türkiye), United Kingdom, United States",
-      "enrollment": 315,
-      "primary_outcomes": "Change From Baseline in the Number of Monthly Migraine Days (MMDs) Averaged Over Weeks 1-12",
-      "start_date": "2023-06-08",
-      "primary_completion_date": "2027-07-31",
-      "has_results": 0,
-      "last_update_date": "2026-12-16",
-      "source_tag": "cloud_ctgov_v2"
-    },
-    {
       "trial_id": "NCT07919678",
       "registry": "ctgov",
       "brief_title": "A Study to Learn About Study Medicine Called Berobenatide in Adults With Knee Pain and Overweight or Obesity (VESPER-OA 1)",
@@ -929,25 +853,6 @@
       "primary_completion_date": "2027-07-30",
       "has_results": 0,
       "last_update_date": "2026-12-21",
-      "source_tag": "cloud_ctgov_v2"
-    },
-    {
-      "trial_id": "NCT07996651",
-      "registry": "ctgov",
-      "brief_title": "A Study of the Safety, Tolerability, and Pharmacokinetics of IG001119 Tablets in Healthy Adults",
-      "conditions": "Pain",
-      "interventions": "IG001119 (DRUG); Placebo (DRUG)",
-      "phase": "PHASE1",
-      "overall_status": "NOT_YET_RECRUITING",
-      "why_stopped": "",
-      "sponsor": "Iongen Therapeutics Co., Ltd.",
-      "countries": "China",
-      "enrollment": 38,
-      "primary_outcomes": "The incidence and severity of adverse events (AEs)",
-      "start_date": "2026-12-23",
-      "primary_completion_date": "2027-05-16",
-      "has_results": 0,
-      "last_update_date": "2026-12-16",
       "source_tag": "cloud_ctgov_v2"
     },
     {
@@ -5314,17 +5219,17 @@
       "source_tag": "cloud_europepmc"
     },
     {
-      "pub_id": "PMCID:PMC13917139",
+      "pub_id": "PMID:43250262",
       "title": "Chronic Pruritus in Dermatological Practice: Recommendations from the SIDeMaST Skin Allergy Study Group",
       "journal": "Dermatol Pract Concept",
       "pub_year": 2026,
       "pub_date": "2026-12-01",
-      "authors": "Napolitano M, Potestio L, Ferrucci S, Zussino M, Stingeni L, Hansel K, Galeotti T, Martina E, Diotallevi F, Lauletta G, Patruno C.",
+      "authors": "Napolitano M, Potestio L, Ferrucci SM, Zussino M, Stingeni L, Hansel K, Galeotti T, Martina E, Diotallevi F, SIDeMaST Skin Allergy Study Group, Lauletta G, Patruno C.",
       "cited_by_count": 0,
-      "doi": "",
+      "doi": "10.5826/dpc.16s2a7925",
       "nct_ids": "",
-      "abstract_snippet": "",
-      "url": "https://europepmc.org/article/PMC/PMC13917139",
+      "abstract_snippet": "Chronic pruritus (CP), defined as itch lasting at least 6 weeks, is a frequent and potentially disabling symptom requiring a structured diagnostic and therapeutic approach. The SIDeMaST Skin Allergy Study Group developed these practice-oriented recommendations through a narrative synthesis of international guidelines, consensus documents, and clinically relevant evidence. Using the International Forum for the Study o",
+      "url": "https://doi.org/10.5826/dpc.16s2a7925",
       "source_tag": "cloud_europepmc"
     },
     {
@@ -6728,9 +6633,9 @@
       "source_tag": "cloud_europepmc"
     }
   ],
-  "finished_at": "2026-12-30 02:56:19 UTC",
+  "finished_at": "2026-12-31 02:52:58 UTC",
   "counts": {
-    "clinical_trials": 49,
+    "clinical_trials": 44,
     "fda_approvals": 96,
     "safety_signals": 159,
     "target_science": 14,
